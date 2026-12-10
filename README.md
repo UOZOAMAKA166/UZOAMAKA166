@@ -1,3 +1,5 @@
+![Obasi Uzomaka Favour — Beyond a single discipline](./file_00000000866c81f4bed54ddb2cd8d7d2.png)
+
 <div align="center">
 
 # OBASI UZOMAKA FAVOUR
